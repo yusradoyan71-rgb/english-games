@@ -419,6 +419,6 @@ class App {
   }
 }
 
-window.addEventListener("DOMContentLoaded", () => {
+window.addEventListener("load", () => {
   window.sortItApp = new App();
 });

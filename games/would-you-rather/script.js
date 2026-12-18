@@ -273,6 +273,8 @@ class WouldYouRatherGame {
    * Q 16+: Stage 4 (Challenge)
    */
   getStageForQuestion(num) {
+    const level = Number(document.querySelector('#difficulty').value);
+    if (level) return level;
     if (num <= 5) return 1;
     if (num <= 10) return 2;
     if (num <= 15) return 3;
@@ -305,18 +307,6 @@ class WouldYouRatherGame {
 
     // Pick non-repeated question
     this.currentQuestion = this.pickQuestion(stage);
-    if (!this.currentQuestion) {
-      // If pool exhausted in that stage, pick from any available in that grade
-      this.currentQuestion = this.pickFallbackQuestion();
-    }
-
-    if (!this.currentQuestion) {
-      this.endGame();
-      return;
-    }
-
-    this.usedQuestionIds.add(this.currentQuestion.id);
-
     // Update HUD
     this.updateArenaHUD(stage);
 
@@ -333,29 +323,7 @@ class WouldYouRatherGame {
     const bankKey = `grade${this.grade}`;
     const stageKey = `stage${stage}`;
     const bank = WOULD_YOU_RATHER_DATA[bankKey][stageKey] || [];
-    const available = bank.filter(q => !this.usedQuestionIds.has(q.id));
-
-    if (available.length === 0) return null;
-    const randomIndex = Math.floor(Math.random() * available.length);
-    return available[randomIndex];
-  }
-
-  pickFallbackQuestion() {
-    const bankKey = `grade${this.grade}`;
-    const allStages = ['stage1', 'stage2', 'stage3', 'stage4'];
-    let allAvailable = [];
-    allStages.forEach(st => {
-      const list = WOULD_YOU_RATHER_DATA[bankKey][st] || [];
-      list.forEach(q => {
-        if (!this.usedQuestionIds.has(q.id)) {
-          allAvailable.push(q);
-        }
-      });
-    });
-
-    if (allAvailable.length === 0) return null;
-    const randomIndex = Math.floor(Math.random() * allAvailable.length);
-    return allAvailable[randomIndex];
+    return drawFresh('rather-'+stage,bank,q=>q.id)[0];
   }
 
   updateArenaHUD(stage) {

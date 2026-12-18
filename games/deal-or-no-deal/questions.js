@@ -538,3 +538,591 @@ const DEAL_DECISION_PROMPTS = [
   "Convince your teammates: Should we secure this guaranteed money or gamble on our Secret Box?",
   "Tell the class: What will your team do if the next box opened is 250.000.000 TL?"
 ];
+DEAL_SPEAKING_BANK.grade7.level1.push(...[
+  {
+    "fresh": true,
+    "id": "new-7-1-0",
+    "prompt": "What do you usually do in the first ten minutes after school?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-1",
+    "prompt": "Which seat in your classroom do you like best? Why?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-2",
+    "prompt": "What do you carry in your bag besides books?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-3",
+    "prompt": "Which animal would you like to see in the wild?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-4",
+    "prompt": "What can you buy at a bakery near your home?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-5",
+    "prompt": "What is the first sound you hear in the morning?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-6",
+    "prompt": "Which sport do you enjoy watching with friends?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-7",
+    "prompt": "What do you wear on a rainy school day?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-8",
+    "prompt": "What does a good team captain do?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-9",
+    "prompt": "Which room in your home is the quietest?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-10",
+    "prompt": "What do you usually do while waiting for a bus?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-1-11",
+    "prompt": "What did you drink with breakfast today?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  }
+]);
+DEAL_SPEAKING_BANK.grade7.level2.push(...[
+  {
+    "fresh": true,
+    "id": "new-7-2-0",
+    "prompt": "Describe a friend without saying their name. Can we guess?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-1",
+    "prompt": "Tell us about a time you learned a new game.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-2",
+    "prompt": "How do you get ready for a school trip?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-3",
+    "prompt": "What did you do during your last school break?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-4",
+    "prompt": "Compare two animals that live in different places.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-5",
+    "prompt": "You have a free afternoon and no money. What can you do?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-6",
+    "prompt": "What will your town look like in twenty years?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-7",
+    "prompt": "Explain how to play a game from your childhood.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-8",
+    "prompt": "Plan a picnic and tell us what each friend will bring.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-9",
+    "prompt": "What are two ways to save water at school?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-10",
+    "prompt": "Describe a person you admire and one thing they achieved.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-2-11",
+    "prompt": "What happened the last time you tried something new?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  }
+]);
+DEAL_SPEAKING_BANK.grade7.level3.push(...[
+  {
+    "fresh": true,
+    "id": "new-7-3-0",
+    "prompt": "Your class can invite a famous athlete. Who should visit and what will you ask?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-1",
+    "prompt": "A friend wants a pet but has little free time. What advice can you give?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-2",
+    "prompt": "Choose a new club for your school and convince us to join.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-3",
+    "prompt": "You find a lost dog near school. Explain how you can help safely.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-4",
+    "prompt": "Your team lost a match. Give a short speech to help them feel better.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-5",
+    "prompt": "A visitor has two hours in your town. Plan a short tour and explain your choices.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-6",
+    "prompt": "Which is more useful for learning English: songs or cartoons? Give examples.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-7",
+    "prompt": "Imagine a day at school with no electricity. How would lessons change?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-8",
+    "prompt": "Design a park for both children and older people. What will you include?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-9",
+    "prompt": "How could your class make less rubbish during lunch? Suggest two changes.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-10",
+    "prompt": "Your outdoor party is cancelled because of rain. Explain your new plan.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-7-3-11",
+    "prompt": "Tell a short story that begins with a strange sound at the door.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  }
+]);
+DEAL_SPEAKING_BANK.grade8.level1.push(...[
+  {
+    "fresh": true,
+    "id": "new-8-1-0",
+    "prompt": "What do you usually say when you answer a phone call?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-1",
+    "prompt": "Which chore takes you the longest?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-2",
+    "prompt": "What is one thing you never share online?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-3",
+    "prompt": "Which ingredient makes a sandwich better?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-4",
+    "prompt": "What do you like to do with a close friend after school?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-5",
+    "prompt": "Which outdoor activity looks exciting to you?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-6",
+    "prompt": "What do you check before you leave for a trip?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-7",
+    "prompt": "Which kitchen tool do you use most often?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-8",
+    "prompt": "What is a polite way to refuse an invitation?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-9",
+    "prompt": "What item would you put in an emergency bag first?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-10",
+    "prompt": "Which invention do you use before school?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-1-11",
+    "prompt": "How do you usually keep in touch with relatives?",
+    "category": "Speaking",
+    "target": "1–2 sentences",
+    "hint": "Start with one detail. Then tell us why."
+  }
+]);
+DEAL_SPEAKING_BANK.grade8.level2.push(...[
+  {
+    "fresh": true,
+    "id": "new-8-2-0",
+    "prompt": "Invite your friend to a concert. Include a time and a meeting place.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-1",
+    "prompt": "Your friend is busy on Saturday. Suggest a different plan.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-2",
+    "prompt": "Describe how to make a fruit salad in three steps.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-3",
+    "prompt": "You called the wrong number. What would you say?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-4",
+    "prompt": "What should you do before clicking a link from a stranger?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-5",
+    "prompt": "Compare staying in a hotel with staying at a campsite.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-6",
+    "prompt": "Leave a voice message asking a classmate about a missed lesson.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-7",
+    "prompt": "How can two people share kitchen chores fairly?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-8",
+    "prompt": "Explain how to check the weather before a hiking trip.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-9",
+    "prompt": "Tell us about a useful discovery and what it changed.",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-10",
+    "prompt": "What should a tourist pack for a winter visit to your town?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-2-11",
+    "prompt": "How can you tell if a friend is a good listener?",
+    "category": "Speaking",
+    "target": "2–3 sentences",
+    "hint": "Use “first”, “then” or “because” to connect two ideas."
+  }
+]);
+DEAL_SPEAKING_BANK.grade8.level3.push(...[
+  {
+    "fresh": true,
+    "id": "new-8-3-0",
+    "prompt": "A friend posts your photo without asking. What would you say and why?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-1",
+    "prompt": "Two friends invite you to different events at the same time. How do you reply to each?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-2",
+    "prompt": "A tourist has lost a bag at the station. Act out a call to the information desk.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-3",
+    "prompt": "Your class wants an adventure trip. Compare two activities and recommend one.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-4",
+    "prompt": "A new student eats alone every day. Plan a way to include them without embarrassing them.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-5",
+    "prompt": "Design an app to help teenagers manage chores. Describe two features.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-6",
+    "prompt": "A recipe serves four but eight guests are coming. Explain how to adapt the meal.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-7",
+    "prompt": "Should museums offer free entry to students? Explain a benefit and a possible problem.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-8",
+    "prompt": "A video makes an amazing scientific claim. How would you check it before sharing?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-9",
+    "prompt": "Your town gets crowded in summer. How can visitors help protect local places?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-10",
+    "prompt": "A group chat keeps you awake at night. What rules would you suggest to your friends?",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  },
+  {
+    "fresh": true,
+    "id": "new-8-3-11",
+    "prompt": "Explain how your family could stay in touch if mobile networks stopped working.",
+    "category": "Speaking",
+    "target": "3–4 sentences",
+    "hint": "Explain your plan or opinion and give a specific example."
+  }
+]);

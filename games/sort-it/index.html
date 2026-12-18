@@ -269,6 +269,12 @@
     </div>
   </div>
 
-  <script type="module" src="app.js"></script>
+  <script src="../rotation.js"></script>
+  <script>
+    const loader = document.createElement('script');
+    if (location.protocol === 'file:') loader.src = 'offline.js';
+    else { loader.type = 'module'; loader.src = 'app.js'; }
+    document.head.append(loader);
+  </script>
 </body>
 </html>

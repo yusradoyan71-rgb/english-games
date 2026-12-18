@@ -28,7 +28,7 @@ class PasaparolaGame {
     this.initDecks();
 
     // Start with a valid initial game state immediately
-    this.startNewGame(this.grade, this.teamCount);
+    // The setup screen starts the first board.
   }
 
   getSourceList(grade) {
@@ -89,14 +89,7 @@ class PasaparolaGame {
       };
     }
 
-    if (deck.pointer >= deck.pool.length) {
-      deck.pool = this.shuffleArray(deck.pool);
-      deck.pointer = 0;
-    }
-
-    const q = deck.pool[deck.pointer];
-    deck.pointer++;
-    return q;
+    return drawFresh('wheel-'+grade+'-'+letter,deck.pool,q=>q.answer.toUpperCase())[0];
   }
 
   // Setup / Reset new game

@@ -122,6 +122,1003 @@ const TABOO_DECK = [
   { word: "TREND", taboo: ["popular", "viral", "now", "everyone"], unit: "g7_life_online" },
   { word: "DIGITAL DETOX", taboo: ["break", "no phone", "off", "healthy"], unit: "g7_life_online" }
 ];
+TABOO_DECK.forEach((card,i) => {
+  card.level = i < 47 ? 1 : i < 89 ? 2 : 3;
+  if (card.unit && ['FOLLOW','STREAM','UPLOAD','DOWNLOAD','SWIPE','SCROLL','BROWSE','LOG ON','TREND','HASHTAG'].includes(card.word)) card.level = 2;
+});
+TABOO_DECK.push(...[
+  {
+    "word": "MOUSE",
+    "level": 1,
+    "taboo": [
+      "click",
+      "hand",
+      "animal"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "SCREEN",
+    "level": 1,
+    "taboo": [
+      "see",
+      "monitor",
+      "picture"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "EMAIL",
+    "level": 1,
+    "taboo": [
+      "send",
+      "letter",
+      "message"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "VIDEO",
+    "level": 1,
+    "taboo": [
+      "watch",
+      "film",
+      "play"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "GAME",
+    "level": 1,
+    "taboo": [
+      "fun",
+      "win",
+      "play"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "PHOTO",
+    "level": 1,
+    "taboo": [
+      "picture",
+      "take",
+      "camera"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "KEYBOARD",
+    "level": 1,
+    "taboo": [
+      "letter",
+      "type",
+      "computer"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "TABLET",
+    "level": 1,
+    "taboo": [
+      "screen",
+      "touch",
+      "phone"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "LAPTOP",
+    "level": 1,
+    "taboo": [
+      "computer",
+      "carry",
+      "screen"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "INTERNET",
+    "level": 1,
+    "taboo": [
+      "online",
+      "web",
+      "connection"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "APPLE",
+    "level": 1,
+    "taboo": [
+      "fruit",
+      "red",
+      "tree"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "BUS STOP",
+    "level": 1,
+    "taboo": [
+      "wait",
+      "transport",
+      "road"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CLOCK",
+    "level": 1,
+    "taboo": [
+      "time",
+      "wall",
+      "hour"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SHOE",
+    "level": 1,
+    "taboo": [
+      "foot",
+      "wear",
+      "walk"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "MILK",
+    "level": 1,
+    "taboo": [
+      "drink",
+      "cow",
+      "white"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CHAIR",
+    "level": 1,
+    "taboo": [
+      "sit",
+      "table",
+      "legs"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "BREAD",
+    "level": 1,
+    "taboo": [
+      "eat",
+      "bakery",
+      "sandwich"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "FISH",
+    "level": 1,
+    "taboo": [
+      "swim",
+      "water",
+      "animal"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "HAT",
+    "level": 1,
+    "taboo": [
+      "head",
+      "wear",
+      "cap"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "FLOWER",
+    "level": 1,
+    "taboo": [
+      "garden",
+      "smell",
+      "plant"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "BIRD",
+    "level": 1,
+    "taboo": [
+      "fly",
+      "wing",
+      "sky"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "PENCIL",
+    "level": 1,
+    "taboo": [
+      "write",
+      "draw",
+      "school"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "WINDOW",
+    "level": 1,
+    "taboo": [
+      "glass",
+      "open",
+      "wall"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "DANCE",
+    "level": 1,
+    "taboo": [
+      "music",
+      "move",
+      "party"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CHEESE",
+    "level": 1,
+    "taboo": [
+      "milk",
+      "yellow",
+      "pizza"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "HORSE",
+    "level": 1,
+    "taboo": [
+      "ride",
+      "animal",
+      "farm"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CAKE",
+    "level": 1,
+    "taboo": [
+      "birthday",
+      "sweet",
+      "candle"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "ORANGE",
+    "level": 1,
+    "taboo": [
+      "fruit",
+      "juice",
+      "colour"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SOCK",
+    "level": 1,
+    "taboo": [
+      "foot",
+      "shoe",
+      "wear"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SWIM",
+    "level": 1,
+    "taboo": [
+      "water",
+      "pool",
+      "sea"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "PASSWORD",
+    "level": 2,
+    "taboo": [
+      "secret",
+      "account",
+      "login",
+      "key"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "CHARGER",
+    "level": 2,
+    "taboo": [
+      "battery",
+      "phone",
+      "electricity",
+      "cable"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "SEARCH",
+    "level": 2,
+    "taboo": [
+      "find",
+      "internet",
+      "look",
+      "type"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "HEADPHONES",
+    "level": 2,
+    "taboo": [
+      "listen",
+      "music",
+      "ears",
+      "sound"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "PRINTER",
+    "level": 2,
+    "taboo": [
+      "paper",
+      "ink",
+      "computer",
+      "copy"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "WEBSITE",
+    "level": 2,
+    "taboo": [
+      "page",
+      "internet",
+      "address",
+      "browser"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "MESSAGE",
+    "level": 2,
+    "taboo": [
+      "text",
+      "send",
+      "phone",
+      "friend"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "LINK",
+    "level": 2,
+    "taboo": [
+      "click",
+      "address",
+      "page",
+      "web"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "COMMENT",
+    "level": 2,
+    "taboo": [
+      "post",
+      "write",
+      "opinion",
+      "reply"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "PROFILE",
+    "level": 2,
+    "taboo": [
+      "account",
+      "picture",
+      "name",
+      "user"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "TRAFFIC",
+    "level": 2,
+    "taboo": [
+      "road",
+      "car",
+      "busy",
+      "jam"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SUITCASE",
+    "level": 2,
+    "taboo": [
+      "travel",
+      "bag",
+      "clothes",
+      "holiday"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "LIFEGUARD",
+    "level": 2,
+    "taboo": [
+      "pool",
+      "save",
+      "swim",
+      "beach"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "RECIPE",
+    "level": 2,
+    "taboo": [
+      "cook",
+      "food",
+      "ingredients",
+      "steps"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "NEIGHBOUR",
+    "level": 2,
+    "taboo": [
+      "house",
+      "next",
+      "live",
+      "street"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "DENTIST",
+    "level": 2,
+    "taboo": [
+      "teeth",
+      "mouth",
+      "doctor",
+      "pain"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "MUSEUM",
+    "level": 2,
+    "taboo": [
+      "history",
+      "old",
+      "art",
+      "visit"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "WHISPER",
+    "level": 2,
+    "taboo": [
+      "quiet",
+      "voice",
+      "speak",
+      "ear"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "STADIUM",
+    "level": 2,
+    "taboo": [
+      "sport",
+      "crowd",
+      "match",
+      "seats"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "APPOINTMENT",
+    "level": 2,
+    "taboo": [
+      "time",
+      "meet",
+      "doctor",
+      "date"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "FACTORY",
+    "level": 2,
+    "taboo": [
+      "make",
+      "workers",
+      "machines",
+      "products"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "QUEUE",
+    "level": 2,
+    "taboo": [
+      "line",
+      "wait",
+      "people",
+      "turn"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "JOURNEY",
+    "level": 2,
+    "taboo": [
+      "travel",
+      "trip",
+      "long",
+      "train"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "POCKET",
+    "level": 2,
+    "taboo": [
+      "clothes",
+      "small",
+      "trousers",
+      "money"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SOUVENIR",
+    "level": 2,
+    "taboo": [
+      "gift",
+      "holiday",
+      "remember",
+      "buy"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "BORROW",
+    "level": 2,
+    "taboo": [
+      "take",
+      "return",
+      "lend",
+      "book"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "INVITE",
+    "level": 2,
+    "taboo": [
+      "party",
+      "ask",
+      "come",
+      "friend"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "RECYCLE",
+    "level": 2,
+    "taboo": [
+      "waste",
+      "paper",
+      "plastic",
+      "reuse"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "REFEREE",
+    "level": 2,
+    "taboo": [
+      "match",
+      "rules",
+      "whistle",
+      "player"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CALENDAR",
+    "level": 2,
+    "taboo": [
+      "date",
+      "month",
+      "year",
+      "day"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "ATTACHMENT",
+    "level": 3,
+    "taboo": [
+      "file",
+      "email",
+      "send",
+      "document"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "SUBSCRIBER",
+    "level": 3,
+    "taboo": [
+      "channel",
+      "follow",
+      "videos",
+      "join"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "BOOKMARK",
+    "level": 3,
+    "taboo": [
+      "save",
+      "page",
+      "browser",
+      "favourite"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "FIREWALL",
+    "level": 3,
+    "taboo": [
+      "security",
+      "network",
+      "protect",
+      "computer"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "USERNAME",
+    "level": 3,
+    "taboo": [
+      "login",
+      "account",
+      "name",
+      "password"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "CYBERBULLYING",
+    "level": 3,
+    "taboo": [
+      "online",
+      "hurt",
+      "message",
+      "internet"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "UPDATE",
+    "level": 3,
+    "taboo": [
+      "new",
+      "version",
+      "software",
+      "install"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "LOCATION",
+    "level": 3,
+    "taboo": [
+      "map",
+      "address",
+      "place",
+      "GPS"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "ADVERTISEMENT",
+    "level": 3,
+    "taboo": [
+      "sell",
+      "product",
+      "buy",
+      "commercial"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "VIRUS",
+    "level": 3,
+    "taboo": [
+      "computer",
+      "sick",
+      "program",
+      "damage"
+    ],
+    "fresh": true,
+    "unit": "g7_life_online"
+  },
+  {
+    "word": "RESPONSIBILITY",
+    "level": 3,
+    "taboo": [
+      "duty",
+      "task",
+      "job",
+      "must"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "PERMISSION",
+    "level": 3,
+    "taboo": [
+      "allow",
+      "ask",
+      "can",
+      "parent"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "ACHIEVEMENT",
+    "level": 3,
+    "taboo": [
+      "success",
+      "goal",
+      "win",
+      "proud"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "EARTHQUAKE",
+    "level": 3,
+    "taboo": [
+      "shake",
+      "ground",
+      "disaster",
+      "building"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "VOLUNTEER",
+    "level": 3,
+    "taboo": [
+      "help",
+      "free",
+      "work",
+      "money"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "PREDICTION",
+    "level": 3,
+    "taboo": [
+      "future",
+      "guess",
+      "happen",
+      "weather"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "RESERVATION",
+    "level": 3,
+    "taboo": [
+      "book",
+      "hotel",
+      "table",
+      "restaurant"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "COMPETITION",
+    "level": 3,
+    "taboo": [
+      "contest",
+      "prize",
+      "win",
+      "race"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "INGREDIENT",
+    "level": 3,
+    "taboo": [
+      "recipe",
+      "cook",
+      "food",
+      "add"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "INVENTION",
+    "level": 3,
+    "taboo": [
+      "new",
+      "create",
+      "idea",
+      "scientist"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "EXPERIMENT",
+    "level": 3,
+    "taboo": [
+      "science",
+      "test",
+      "lab",
+      "result"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "POLLUTION",
+    "level": 3,
+    "taboo": [
+      "air",
+      "dirty",
+      "environment",
+      "waste"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "APOLOGY",
+    "level": 3,
+    "taboo": [
+      "sorry",
+      "mistake",
+      "forgive",
+      "say"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "PATIENCE",
+    "level": 3,
+    "taboo": [
+      "wait",
+      "calm",
+      "time",
+      "slow"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "EVIDENCE",
+    "level": 3,
+    "taboo": [
+      "proof",
+      "show",
+      "true",
+      "detective"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "DECISION",
+    "level": 3,
+    "taboo": [
+      "choice",
+      "choose",
+      "make",
+      "option"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "OPPORTUNITY",
+    "level": 3,
+    "taboo": [
+      "chance",
+      "time",
+      "possible",
+      "job"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "SHELTER",
+    "level": 3,
+    "taboo": [
+      "safe",
+      "protect",
+      "animals",
+      "home"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "CONFIDENCE",
+    "level": 3,
+    "taboo": [
+      "believe",
+      "self",
+      "sure",
+      "brave"
+    ],
+    "fresh": true
+  },
+  {
+    "word": "AGREEMENT",
+    "level": 3,
+    "taboo": [
+      "same",
+      "opinion",
+      "yes",
+      "deal"
+    ],
+    "fresh": true
+  }
+]);
+
 
 // Sound System (Web Audio API)
 class SoundFX {
@@ -294,9 +1291,9 @@ function startGame() {
     ? TABOO_DECK.filter(card => card.unit === "g7_life_online")
     : [...TABOO_DECK];
 
-  gameState.deck = shuffleArray(pool);
-  gameState.currentCardIndex = 0;
-
+  const level = Number(document.querySelector('#difficulty').value);
+  gameState.deck = pool.filter(card => !level || card.level === level)
+    .map(card => ({ ...card, taboo: card.taboo.slice(0, (level || card.level) === 1 ? 3 : 4) }));
   startRound();
 }
 
@@ -341,12 +1338,7 @@ function updatePassButton() {
 }
 
 function displayNextCard() {
-  if (gameState.currentCardIndex >= gameState.deck.length) {
-    gameState.deck = shuffleArray(TABOO_DECK);
-    gameState.currentCardIndex = 0;
-  }
-
-  const card = gameState.deck[gameState.currentCardIndex];
+  const [card] = drawFresh('taboo',gameState.deck,c=>c.word);
   targetWordEl.textContent = card.word;
 
   forbiddenListEl.innerHTML = "";
@@ -387,7 +1379,6 @@ function handleCorrect() {
   sfx.playCorrect();
   gameState.teams[gameState.currentTeam].score += 1;
   updateScoreboard();
-  gameState.currentCardIndex++;
   displayNextCard();
 }
 
@@ -395,7 +1386,6 @@ function handleTaboo() {
   sfx.playBuzz();
   gameState.teams[gameState.currentTeam].score = Math.max(0, gameState.teams[gameState.currentTeam].score - 1);
   updateScoreboard();
-  gameState.currentCardIndex++;
   displayNextCard();
 }
 
@@ -403,7 +1393,6 @@ function handlePass() {
   if (gameState.passesLeft > 0 || gameState.maxPasses > 50) {
     if (gameState.maxPasses <= 50) gameState.passesLeft--;
     updatePassButton();
-    gameState.currentCardIndex++;
     displayNextCard();
   }
 }

@@ -127,15 +127,10 @@ export class GameEngine {
   }
 
   prepareDeck() {
-    const rawDeck = [...this.activeLevelData.deck];
-    for (let i = rawDeck.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [rawDeck[i], rawDeck[j]] = [rawDeck[j], rawDeck[i]];
-    }
-
-    const targetCount = this.activeLevelData.cardsTarget || rawDeck.length;
-    this.deck = rawDeck.slice(0, targetCount);
+    const {id, deck, cardsTarget} = this.activeLevelData;
+    this.deck = drawFresh('sort-'+id,deck,c=>c.item.toLowerCase(),cardsTarget || deck.length);
   }
+
 
   serveNextCard() {
     if (this.currentCardIndex >= this.deck.length) {

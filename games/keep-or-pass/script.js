@@ -1859,9 +1859,16 @@ function initDomElements() {
   revealDescText = document.getElementById("revealDescText");
 }
 
+let rewardBag = [];
 function getRandomReward() {
-  const reward = MYSTERY_REWARDS[Math.floor(Math.random() * MYSTERY_REWARDS.length)];
-  return { ...reward };
+  if (!rewardBag.length) {
+    // Each block contains five gains and five losses in random order.
+    rewardBag = shuffle([...shuffle([...MYSTERY_REWARDS]).slice(0,5),
+      ...shuffle([10,20,30,40,50,100]).slice(0,5).map(n => ({
+        points:-n, icon:'💥', badge:'POINT LOSS', text:'-'+n+' POINTS'
+      }))]);
+  }
+  return rewardBag.pop();
 }
 
 if (typeof document !== "undefined") {
@@ -1902,6 +1909,7 @@ function initEvents() {
 }
 
 function startMatch() {
+  rewardBag = [];
   sfx.init();
   const teamBtn = document.querySelector("#teamOptions .pill-btn.active");
   const teamCount = teamBtn ? parseInt(teamBtn.dataset.teams, 10) : 2;
@@ -2092,8 +2100,8 @@ function handleKeepChoice() {
   showRevealScreen({
     actionTag: `${currentTeam.name} KEPT THE REWARD!`,
     targetTeamName: currentTeam.name,
-    descText: `Awesome decision! +${rew.points} points kept by ${currentTeam.name}.`,
-    isGain: true
+    descText: `${currentTeam.name} kept the box and ${rew.points > 0 ? "gained" : "lost"} ${Math.abs(rew.points)} points.`,
+    isGain: rew.points > 0
   });
 }
 
@@ -2138,8 +2146,8 @@ function executePassToTeam(targetTeamIdx) {
   showRevealScreen({
     actionTag: `PASSED TO ${recipientTeam.name.toUpperCase()}!`,
     targetTeamName: recipientTeam.name,
-    descText: `${activeTeam.name} passed the box! +${rew.points} points awarded to ${recipientTeam.name}.`,
-    isGain: true
+    descText: `${activeTeam.name} passed the box! ${recipientTeam.name} ${rew.points > 0 ? "gained" : "lost"} ${Math.abs(rew.points)} points.`,
+    isGain: rew.points > 0
   });
 }
 
@@ -2159,11 +2167,11 @@ function showRevealScreen({ actionTag, targetTeamName, descText, isGain }) {
 
   revealIcon.textContent = rew.icon || "⭐";
   revealPointsText.textContent = rew.text || `+${rew.points} POINTS`;
-  revealBadge.className = "reveal-badge gain-badge";
+  revealBadge.className = isGain ? "reveal-badge gain-badge" : "reveal-badge loss-badge";
   revealBadge.textContent = rew.badge || "GAIN";
   revealDescText.textContent = descText;
 
-  sfx.playFanfare();
+  isGain ? sfx.playFanfare() : sfx.playBoom();
 }
 
 function nextQuestion() {

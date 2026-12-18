@@ -503,6 +503,846 @@ const grade8Questions = [
   { letter: "Z", question: "A sliding mechanical device used to close jackets, bags, or trousers.", answer: "ZIPPER", grade: 8, category: "clothes" }
 ];
 
+grade7Questions.push(...[
+  {
+    "answer": "ANCHOR",
+    "question": "A heavy metal object that keeps a boat in one place.",
+    "grade": 7,
+    "letter": "A",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "BROOM",
+    "question": "You sweep the floor with this long brush.",
+    "grade": 7,
+    "letter": "B",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "CANDLE",
+    "question": "You blow this out on a birthday cake.",
+    "grade": 7,
+    "letter": "C",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "DRUM",
+    "question": "You hit this musical instrument with two sticks.",
+    "grade": 7,
+    "letter": "D",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ENVELOPE",
+    "question": "You put a letter inside this before posting it.",
+    "grade": 7,
+    "letter": "E",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "FORK",
+    "question": "You use this tool with several points to eat pasta.",
+    "grade": 7,
+    "letter": "F",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "GLOVE",
+    "question": "You wear this on one hand to keep it warm.",
+    "grade": 7,
+    "letter": "G",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "HAMMER",
+    "question": "You use this tool to hit a nail into wood.",
+    "grade": 7,
+    "letter": "H",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "INK",
+    "question": "The coloured liquid inside a pen.",
+    "grade": 7,
+    "letter": "I",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "JELLYFISH",
+    "question": "A soft sea animal with long arms that can sting.",
+    "grade": 7,
+    "letter": "J",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "KNEE",
+    "question": "The part in the middle of your leg that bends.",
+    "grade": 7,
+    "letter": "K",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "LADDER",
+    "question": "You climb this to reach a high shelf or a roof.",
+    "grade": 7,
+    "letter": "L",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "MAGNET",
+    "question": "A small object that sticks to iron and can hold notes on a fridge.",
+    "grade": 7,
+    "letter": "M",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "NEEDLE",
+    "question": "A very thin tool with a tiny hole for thread.",
+    "grade": 7,
+    "letter": "N",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "OCTOPUS",
+    "question": "A sea animal with eight arms.",
+    "grade": 7,
+    "letter": "O",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "PILLOW",
+    "question": "You rest your head on this in bed.",
+    "grade": 7,
+    "letter": "P",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "QUILT",
+    "question": "A thick bed cover made of layers of cloth sewn together.",
+    "grade": 7,
+    "letter": "Q",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ROOF",
+    "question": "The top part of a house that keeps rain out.",
+    "grade": 7,
+    "letter": "R",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "SCISSORS",
+    "question": "You use these to cut paper with two blades.",
+    "grade": 7,
+    "letter": "S",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "TOWEL",
+    "question": "You dry yourself with this after a shower.",
+    "grade": 7,
+    "letter": "T",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "UPSTAIRS",
+    "question": "Go this way to reach a higher floor in a house.",
+    "grade": 7,
+    "letter": "U",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "VET",
+    "question": "A doctor who treats animals.",
+    "grade": 7,
+    "letter": "V",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "WHEEL",
+    "question": "A round part of a bicycle that turns on the road.",
+    "grade": 7,
+    "letter": "W",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "X-AXIS",
+    "question": "The horizontal line on a graph that goes from left to right.",
+    "grade": 7,
+    "letter": "X",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "YO-YO",
+    "question": "A round toy that moves up and down on a string.",
+    "grade": 7,
+    "letter": "Y",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ZIGZAG",
+    "question": "A line that turns left and right again and again at sharp angles.",
+    "grade": 7,
+    "letter": "Z",
+    "category": "Vocabulary",
+    "fresh": true
+  }
+]);
+grade7Questions.push(...[
+  {
+    "answer": "ALARM",
+    "question": "A sound that wakes you up at a set time.",
+    "grade": 7,
+    "letter": "A",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "BRIDGE",
+    "question": "A structure that lets you cross a river without a boat.",
+    "grade": 7,
+    "letter": "B",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "CAVE",
+    "question": "A large natural hole in the side of a mountain.",
+    "grade": 7,
+    "letter": "C",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "DOLPHIN",
+    "question": "A clever sea mammal with a curved fin that often jumps beside boats.",
+    "grade": 7,
+    "letter": "D",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ELBOW",
+    "question": "The joint between your shoulder and your hand.",
+    "grade": 7,
+    "letter": "E",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "FEATHER",
+    "question": "One of the light, soft parts covering a bird.",
+    "grade": 7,
+    "letter": "F",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "GHOST",
+    "question": "In stories, the spirit of a dead person.",
+    "grade": 7,
+    "letter": "G",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "HONEY",
+    "question": "A sweet golden food made by bees.",
+    "grade": 7,
+    "letter": "H",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "IGLOO",
+    "question": "A dome-shaped shelter made from blocks of snow.",
+    "grade": 7,
+    "letter": "I",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "JUG",
+    "question": "A container with a handle used to pour water into glasses.",
+    "grade": 7,
+    "letter": "J",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "KOALA",
+    "question": "An Australian animal that eats eucalyptus leaves.",
+    "grade": 7,
+    "letter": "K",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "LIGHTNING",
+    "question": "A bright flash in the sky during a storm.",
+    "grade": 7,
+    "letter": "L",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "MIRROR",
+    "question": "You look into this to see your own face.",
+    "grade": 7,
+    "letter": "M",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "NECKLACE",
+    "question": "A piece of jewellery worn around your neck.",
+    "grade": 7,
+    "letter": "N",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "OLIVE",
+    "question": "A small green or black fruit used to make cooking oil.",
+    "grade": 7,
+    "letter": "O",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "PARROT",
+    "question": "A colourful bird that can copy human speech.",
+    "grade": 7,
+    "letter": "P",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "QUACK",
+    "question": "The sound a duck makes.",
+    "grade": 7,
+    "letter": "Q",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ROBOT",
+    "question": "A machine that can be programmed to do jobs like a person.",
+    "grade": 7,
+    "letter": "R",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "SHADOW",
+    "question": "The dark shape behind you when you stand in sunlight.",
+    "grade": 7,
+    "letter": "S",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "TUNNEL",
+    "question": "A road or path that goes through a mountain.",
+    "grade": 7,
+    "letter": "T",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "UNICORN",
+    "question": "An imaginary horse with one horn.",
+    "grade": 7,
+    "letter": "U",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "VOWEL",
+    "question": "The name for a letter such as A, E, I, O or U.",
+    "grade": 7,
+    "letter": "V",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "WHALE",
+    "question": "The largest mammal on Earth is a blue one of these.",
+    "grade": 7,
+    "letter": "W",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "X",
+    "question": "The letter between W and Y, often used for an unknown number.",
+    "grade": 7,
+    "letter": "X",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "YAWN",
+    "question": "You open your mouth wide and breathe in when you are sleepy.",
+    "grade": 7,
+    "letter": "Y",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ZOOM",
+    "question": "Which word comes before “in” when you make a photo look bigger on a screen?",
+    "grade": 7,
+    "letter": "Z",
+    "category": "Vocabulary",
+    "fresh": true
+  }
+]);
+grade8Questions.push(...[
+  {
+    "answer": "AUDIENCE",
+    "question": "The people who watch a play or listen to a live talk.",
+    "grade": 8,
+    "letter": "A",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "BORDER",
+    "question": "The line that separates two countries.",
+    "grade": 8,
+    "letter": "B",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "COMPASS",
+    "question": "A tool with a needle that points north.",
+    "grade": 8,
+    "letter": "C",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "DEADLINE",
+    "question": "The last date or time to hand in a project.",
+    "grade": 8,
+    "letter": "D",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ENTRANCE",
+    "question": "The way into a building, opposite the exit.",
+    "grade": 8,
+    "letter": "E",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "FUEL",
+    "question": "Petrol is one example of this source of energy for engines.",
+    "grade": 8,
+    "letter": "F",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "GUESS",
+    "question": "Give an answer when you are not sure it is correct.",
+    "grade": 8,
+    "letter": "G",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "HARBOUR",
+    "question": "A sheltered area of water where ships stay safely near land.",
+    "grade": 8,
+    "letter": "H",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "INVOICE",
+    "question": "A document listing goods sold and the money you must pay.",
+    "grade": 8,
+    "letter": "I",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "JUDGE",
+    "question": "The person in court who decides what punishment to give.",
+    "grade": 8,
+    "letter": "J",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "KILOGRAM",
+    "question": "A unit of mass equal to one thousand grams.",
+    "grade": 8,
+    "letter": "K",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "LEND",
+    "question": "Let someone use your things for a while and get them back later.",
+    "grade": 8,
+    "letter": "L",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "MICROSCOPE",
+    "question": "A science tool that makes tiny things look much bigger.",
+    "grade": 8,
+    "letter": "M",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "NOVEL",
+    "question": "A long written story about imaginary people and events.",
+    "grade": 8,
+    "letter": "N",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "OWNER",
+    "question": "The person something belongs to.",
+    "grade": 8,
+    "letter": "O",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "PIN",
+    "question": "A short secret number used to unlock a phone or bank card.",
+    "grade": 8,
+    "letter": "P",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "QUANTITY",
+    "question": "The amount of something, for example how much flour a recipe needs.",
+    "grade": 8,
+    "letter": "Q",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "RECEIPT",
+    "question": "The small paper a shop gives you to show you have paid.",
+    "grade": 8,
+    "letter": "R",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "SIGNATURE",
+    "question": "Your name written in your own special way on a document.",
+    "grade": 8,
+    "letter": "S",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "TRANSLATE",
+    "question": "Change words from one language into another.",
+    "grade": 8,
+    "letter": "T",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "UNIVERSITY",
+    "question": "A place where you can study for a degree after high school.",
+    "grade": 8,
+    "letter": "U",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "VOTE",
+    "question": "Choose a person or an idea in an election.",
+    "grade": 8,
+    "letter": "V",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "WITNESS",
+    "question": "Someone who sees an accident and can tell others what happened.",
+    "grade": 8,
+    "letter": "W",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "X-AXIS",
+    "question": "On a graph, the horizontal line that crosses the vertical one at zero.",
+    "grade": 8,
+    "letter": "X",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "YACHT",
+    "question": "A boat used for pleasure or racing, often with sails.",
+    "grade": 8,
+    "letter": "Y",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ZIGZAG",
+    "question": "A route with repeated sharp turns in opposite directions.",
+    "grade": 8,
+    "letter": "Z",
+    "category": "Vocabulary",
+    "fresh": true
+  }
+]);
+grade8Questions.push(...[
+  {
+    "answer": "APRON",
+    "question": "You wear this over your clothes to keep them clean while cooking.",
+    "grade": 8,
+    "letter": "A",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "BATTERY",
+    "question": "The part of a mobile phone that stores electrical energy.",
+    "grade": 8,
+    "letter": "B",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "CHOPPING BOARD",
+    "question": "A flat surface used to cut vegetables safely with a knife.",
+    "grade": 8,
+    "letter": "C",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "DIRECTIONS",
+    "question": "Instructions that tell you how to get to a place.",
+    "grade": 8,
+    "letter": "D",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "EMERGENCY",
+    "question": "A dangerous situation when you need help immediately.",
+    "grade": 8,
+    "letter": "E",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "FORECAST",
+    "question": "A report that tells you what the weather will probably be like.",
+    "grade": 8,
+    "letter": "F",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "GARLIC",
+    "question": "A strong-smelling ingredient made of small parts called cloves.",
+    "grade": 8,
+    "letter": "G",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "HEADPHONES",
+    "question": "You wear these over your ears to listen to music privately.",
+    "grade": 8,
+    "letter": "H",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "INTERVIEW",
+    "question": "A meeting where someone asks questions to choose a new worker.",
+    "grade": 8,
+    "letter": "I",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "JAR",
+    "question": "A glass container with a lid, often used for jam.",
+    "grade": 8,
+    "letter": "J",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "KNOT",
+    "question": "You make this by tying two ends of a rope together.",
+    "grade": 8,
+    "letter": "K",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "LID",
+    "question": "A removable cover for a pot or a jar.",
+    "grade": 8,
+    "letter": "L",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "MICROPHONE",
+    "question": "You speak into this device so a crowd can hear you.",
+    "grade": 8,
+    "letter": "M",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "NOTIFICATION",
+    "question": "A small alert on your phone about a new message or event.",
+    "grade": 8,
+    "letter": "N",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "OFFLINE",
+    "question": "Not connected to the internet.",
+    "grade": 8,
+    "letter": "O",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "PLATFORM",
+    "question": "The place at a station where you stand to wait for your train.",
+    "grade": 8,
+    "letter": "P",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "QUALIFICATION",
+    "question": "A certificate showing that you have completed a course or passed an exam.",
+    "grade": 8,
+    "letter": "Q",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "REMOTE CONTROL",
+    "question": "A small device for changing TV channels from the sofa.",
+    "grade": 8,
+    "letter": "R",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "SCREENSHOT",
+    "question": "An image you save of what is on your phone display.",
+    "grade": 8,
+    "letter": "S",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "THERMOMETER",
+    "question": "An instrument used to measure temperature.",
+    "grade": 8,
+    "letter": "T",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "USERNAME",
+    "question": "The name you type with a password to log into an account.",
+    "grade": 8,
+    "letter": "U",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "VINEGAR",
+    "question": "A sour liquid often mixed with oil to dress a salad.",
+    "grade": 8,
+    "letter": "V",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "WHISK",
+    "question": "Beat eggs quickly with a wire kitchen tool.",
+    "grade": 8,
+    "letter": "W",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "X",
+    "question": "The Roman numeral for ten.",
+    "grade": 8,
+    "letter": "X",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "YEAST",
+    "question": "A living ingredient that makes bread dough rise.",
+    "grade": 8,
+    "letter": "Y",
+    "category": "Vocabulary",
+    "fresh": true
+  },
+  {
+    "answer": "ZOOM",
+    "question": "The camera feature that makes distant objects look closer.",
+    "grade": 8,
+    "letter": "Z",
+    "category": "Vocabulary",
+    "fresh": true
+  }
+]);
 // Ensure accessibility in both browser window and Node.js environments
 if (typeof window !== "undefined") {
   window.grade7Questions = grade7Questions;

@@ -559,16 +559,7 @@ function getNextQuestion(level) {
     gradePool = [...g7, ...g8];
   }
 
-  // Filter unused
-  let available = gradePool.filter(q => !state.usedQuestionIds.has(q.id));
-  if (available.length === 0) {
-    // Reset if exhausted
-    state.usedQuestionIds.clear();
-    available = gradePool;
-  }
-
-  const selected = available[Math.floor(Math.random() * available.length)];
-  state.usedQuestionIds.add(selected.id);
+  const [selected] = drawFresh('deal-'+level,gradePool,q=>q.prompt.trim().toLowerCase());
   return selected;
 }
 
@@ -805,7 +796,7 @@ function handleAnswerBankerPhone() {
   }
 
   // Random decision speaking prompt
-  const randPrompt = DEAL_DECISION_PROMPTS[Math.floor(Math.random() * DEAL_DECISION_PROMPTS.length)];
+  const randPrompt = drawFresh('banker',DEAL_DECISION_PROMPTS,x=>x)[0];
   el.dealSpeakingPromptText.textContent = `"${randPrompt}"`;
 
   // Disable buttons until speaking accepted
