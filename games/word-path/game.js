@@ -23,12 +23,6 @@ class WordPathGame {
     this.stageCorrect = 0;
     this.stageAttempts = 0;
 
-    // Balanced Answer Placement Tracker (Guarantees ~50% A / 50% B with max 2 consecutive same letter)
-    this.lastAnswerPosition = null; // 0 for 'A', 1 for 'B'
-    this.consecutiveSamePositionCount = 0;
-    this.totalOptionACount = 0;
-    this.totalOptionBCount = 0;
-
     // Timer
     this.timerInterval = null;
     this.timeLeft = 0;
@@ -270,12 +264,6 @@ class WordPathGame {
     this.totalAttempts = 0;
     this.usedQuestionIds.clear();
 
-    // Reset answer distribution trackers
-    this.lastAnswerPosition = null;
-    this.consecutiveSamePositionCount = 0;
-    this.totalOptionACount = 0;
-    this.totalOptionBCount = 0;
-
     this.activeScreen = 'game';
     this.screenMenu.classList.remove('active');
     this.screenGame.classList.add('active');
@@ -474,34 +462,8 @@ class WordPathGame {
     const formattedSentence = q.question.replace('______', '<span class="blank-highlight">______</span>');
     this.sentenceContainer.innerHTML = `<p class="sentence-text">${formattedSentence}</p>`;
 
-    // Determine balanced position for the correct answer (anti-streak logic)
-    let targetIndex = 0; // 0 for Option A, 1 for Option B
-
-    if (this.consecutiveSamePositionCount >= 2) {
-      // Switch to opposite position to prevent streaks > 2 (e.g. AAAAA or BBBBB)
-      targetIndex = this.lastAnswerPosition === 0 ? 1 : 0;
-    } else if (this.totalOptionACount > this.totalOptionBCount + 1) {
-      targetIndex = 1; // Balance towards B
-    } else if (this.totalOptionBCount > this.totalOptionACount + 1) {
-      targetIndex = 0; // Balance towards A
-    } else {
-      targetIndex = Math.random() < 0.5 ? 0 : 1;
-    }
-
-    // Update tracking
-    if (this.lastAnswerPosition === targetIndex) {
-      this.consecutiveSamePositionCount++;
-    } else {
-      this.lastAnswerPosition = targetIndex;
-      this.consecutiveSamePositionCount = 1;
-    }
-
-    if (targetIndex === 0) {
-      this.totalOptionACount++;
-    } else {
-      this.totalOptionBCount++;
-    }
-
+    // Each question gets an independent draw, regardless of previous answers.
+    const targetIndex = Math.random() < 0.5 ? 0 : 1;
     const correctAnswer = q.correctAnswer;
     const otherOption = q.options.find(opt => opt.toLowerCase().trim() !== correctAnswer.toLowerCase().trim()) || (q.options[0] === correctAnswer ? q.options[1] : q.options[0]);
 
