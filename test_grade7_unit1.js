@@ -104,12 +104,7 @@ assert(Array.isArray(Grade7Unit1.grammarAuctionSentences) && Grade7Unit1.grammar
 // 7. Check Game File Integrations
 console.log("\n7. Testing Game Integrations...");
 
-// Keep or pass
-const kopHtml = fs.readFileSync(path.join(__dirname, 'games', 'keep-or-pass', 'index.html'), 'utf8');
-const kopJs = fs.readFileSync(path.join(__dirname, 'games', 'keep-or-pass', 'script.js'), 'utf8');
-assert(kopHtml.includes('data-unit="life_online"'), "Keep or Pass index.html contains Unit 1: Life Online selector");
-assert(kopHtml.includes('grade7_unit1_life_online.js'), "Keep or Pass index.html imports grade7_unit1_life_online.js");
-assert(kopJs.includes('Grade7Unit1LifeOnline'), "Keep or Pass script.js integrates Grade7Unit1LifeOnline");
+
 
 // Word Rush
 const wrBank = fs.readFileSync(path.join(__dirname, 'games', 'word-rush', 'word-bank.js'), 'utf8');

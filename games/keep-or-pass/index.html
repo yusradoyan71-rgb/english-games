@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Keep or Pass — Team Vocabulary &amp; Strategy Game</title>
+  <title>Keep or Pass — Team Vocabulary &amp; Grammar Game</title>
   <meta name="description" content="Answer the English question correctly, then choose: KEEP the mystery box or PASS it to your opponents!">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@
     <!-- SCREEN 1: SETUP -->
     <section id="setupScreen" class="game-panel active">
       <div class="panel-header">
-        <span class="badge-pill">VOCABULARY &amp; STRATEGY</span>
+        <span class="badge-pill">EVERYDAY VOCABULARY &amp; GRAMMAR</span>
         <h1 class="panel-title">Keep or Pass</h1>
         <p class="panel-desc">Answer correctly to win a mystery box. It can add or subtract points. Keep it or pass it to another team!</p>
       </div>
@@ -55,31 +55,12 @@
           </div>
         </div>
 
-        <div class="setup-group" id="unitGroup">
-          <label class="control-label">📖 Unit</label>
-          <div class="option-pills" id="unitOptions">
-            <button type="button" class="pill-btn active" data-unit="life_online">🌐 Unit 1: Life Online</button>
-            <button type="button" class="pill-btn" data-unit="all">All Units</button>
-          </div>
-        </div>
-
         <div class="setup-group">
-          <label class="control-label">🧩 Topic</label>
+          <label class="control-label">🧩 Questions · A1–A2</label>
           <div class="option-pills" id="topicOptions">
-            <button type="button" class="pill-btn active" data-topic="all">Mixed Review</button>
+            <button type="button" class="pill-btn active" data-topic="all">Vocabulary + Grammar</button>
             <button type="button" class="pill-btn" data-topic="vocabulary">Vocabulary</button>
-            <button type="button" class="pill-btn" data-topic="grammar">Grammar</button>
-            <button type="button" class="pill-btn" data-topic="functional_language">Speaking &amp; Skills</button>
-          </div>
-        </div>
-
-        <div class="setup-group">
-          <label class="control-label">⚡ Difficulty</label>
-          <div class="option-pills" id="difficultyOptions">
-            <button type="button" class="pill-btn active" data-difficulty="all">Mixed</button>
-            <button type="button" class="pill-btn" data-difficulty="easy">Easy (A2)</button>
-            <button type="button" class="pill-btn" data-difficulty="medium">Medium (A2+)</button>
-            <button type="button" class="pill-btn" data-difficulty="hard">Hard (B1)</button>
+            <button type="button" class="pill-btn" data-topic="grammar">Mixed Grammar</button>
           </div>
         </div>
 
@@ -209,7 +190,8 @@
     </section>
   </main>
 
-  <script src="../../data/grade7_unit1_life_online.js"></script>
-  <script src="script.js"></script>
+  <script src="../rotation.js"></script>
+  <script src="questions.js?v=general1"></script>
+  <script src="script.js?v=general1"></script>
 </body>
 </html>
